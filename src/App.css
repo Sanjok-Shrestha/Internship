@@ -1,0 +1,96 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts & Colors */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #f3e5f5);
+  color: #1e293b;
+}
+
+/* App Container */
+.app-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Main Heading */
+.main-heading {
+  font-size: 2.5rem;
+  color: #6b21a8;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  margin-bottom: 40px;
+}
+
+/* Intro Section */
+.intro-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Intro Text */
+.intro-text {
+  font-size: 1.2rem;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: #4f46e5;
+  font-weight: 600;
+  background: linear-gradient(90deg, #0d0c0d, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Image */
+.image-container {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+  transform: scale(0.05);
+}
+
+.intro-image {
+  width: 100%;
+  display: block;
+}
+
+/* Button */
+.btn {
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  color: white;
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+/* Styled Text / Quote */
+.styled-text {
+  font-style: italic;
+  color: #4b5563;
+  font-size: 1rem;
+  max-width: 600px;
+  text-align: center;
+}
